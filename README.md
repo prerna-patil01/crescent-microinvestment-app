@@ -1,49 +1,173 @@
-# Cres-cent — Micro-Investment Platform (Luxury Fintech UI)
+# Cres-cent — AI-Powered Micro-Investment & Wealth Management Platform
+
+## Live Demo
+Website: https://crescent-microinvestment-app.vercel.app/
 
 ## Overview
-Cres-cent is a luxury-themed micro-investment platform UI that rounds up daily transactions and invests the spare change. The stack includes a React + Tailwind frontend and a FastAPI backend with mock APIs.
 
-## Tech
-- Frontend: React (Vite), Tailwind CSS, React Router, Recharts
-- Backend: FastAPI, Uvicorn
+Cres-cent is a full-stack fintech platform designed to help users build wealth through automated micro-investing and intelligent financial management. The platform rounds up everyday transactions, tracks investments, manages SIPs, monitors crypto holdings, and provides portfolio analytics through a luxury-inspired user experience.
 
-## Prerequisites
-- Node.js 18+
-- Python 3.10+
+The project combines a modern React frontend with a FastAPI backend, demonstrating full-stack development, API integration, financial dashboard design, and cloud deployment.
 
-## Setup
-### 1) Backend
-```
-cd backend
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
-pip install -r requirements.txt
-uvicorn main:app --reload --port 8000
-```
-Backend runs at http://127.0.0.1:8000
+---
 
-### 2) Frontend
-```
-cd frontend
-npm install
-npm run dev
-```
-Frontend runs at http://127.0.0.1:5173
+## Key Features
 
-## Pages
-- Home `/` — Hero, feature highlights
-- About `/about` — Story, roundups explainer
-- Features `/features` — Key capabilities
-- Dashboard `/dashboard` — Wallet, invested, roundups, P&L (Line), Portfolio (Pie)
-- Investments `/investments` — Asset cards, Invest modal (Razorpay sandbox placeholder)
-- Achievements `/achievements` — Milestone badges
-- Contact `/contact` — Waitlist form
+### Investment Dashboard
+- Portfolio overview and performance tracking
+- Profit & Loss analytics with interactive charts
+- Asset allocation visualization
+- Real-time portfolio insights
 
-## Configuration
-- Tailwind theme (emerald, cream, gold, charcoal) in `frontend/tailwind.config.js`
-- Fonts loaded in `frontend/index.html` (Playfair Display + Inter)
-- API base in `frontend/src/lib/api.js`
+### Micro-Investing
+- Automated spare-change roundups
+- Investment allocation management
+- Roundup transfer simulation
+- Wealth accumulation tracking
 
-## Notes
-- Razorpay flow is a placeholder; `/invest` returns mock response.
-- CORS enabled for local dev.
+### Stocks & Portfolio Management
+- Stock portfolio management
+- Asset creation, update, and deletion
+- Portfolio allocation controls
+- Investment monitoring dashboard
+
+### Crypto Tracking
+- Cryptocurrency price monitoring
+- Holdings management
+- Portfolio value calculation
+- Multi-asset investment tracking
+
+### Wallet System
+- Wallet balance management
+- UPI-based top-up simulation
+- Transaction tracking
+- Roundup fund transfers
+
+### User Management
+- OTP-based authentication workflow
+- User profile management
+- Preferences and notification settings
+- KYC status tracking
+
+### Gamification
+- Achievement badges
+- Reward points system
+- Investment milestones
+- Leaderboard functionality
+
+---
+
+## Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Recharts
+
+### Backend
+- FastAPI
+- Pydantic
+- Uvicorn
+
+### Deployment
+- Vercel (Frontend)
+- Render (Backend)
+
+---
+
+## Project Architecture
+
+text crescent-microinvestment-app/ ├── frontend/ │   ├── src/ │   ├── public/ │   └── React + Tailwind UI │ ├── backend/ │   ├── main.py │   ├── requirements.txt │   └── FastAPI APIs │ └── README.md 
+
+## API Endpoints
+
+### Core APIs
+- GET /summary
+- GET /portfolio
+- GET /pnl
+- GET /stocks
+- POST /stocks
+- PUT /stocks/{symbol}
+- DELETE /stocks/{symbol}
+
+### Wallet APIs
+- POST /wallet/topup
+- POST /roundups/transfer
+
+### User APIs
+- GET /user
+- PUT /user
+- GET /preferences
+- PUT /preferences
+
+### Crypto APIs
+- GET /crypto
+- GET /crypto/holdings
+
+### Gamification APIs
+- GET /gamification/points
+- GET /gamification/badges
+- GET /gamification/leaderboard
+
+---
+
+## Local Setup
+
+### Backend
+
+bash cd backend  python -m venv .venv  # Windows .venv\Scripts\activate  # Linux / Mac source .venv/bin/activate  pip install -r requirements.txt  uvicorn main:app --reload --port 8000 
+
+Backend runs at:
+
+text http://127.0.0.1:8000 
+
+### Frontend
+
+bash cd frontend  npm install  npm run dev 
+
+Frontend runs at:
+
+text http://127.0.0.1:5173 
+
+---
+
+## Deployment
+
+### Frontend
+Hosted on Vercel
+
+https://crescent-microinvestment-app.vercel.app/
+
+### Backend
+Hosted on Render
+
+https://crescent-microinvestment-app.onrender.com/
+
+API Documentation:
+
+https://crescent-microinvestment-app.onrender.com/docs
+
+---
+
+## Future Enhancements
+
+- Real stock market API integration
+- Real-time market data streaming
+- AI-powered investment recommendations
+- Mutual fund integration
+- Goal-based investing
+- Advanced risk analysis
+- Transaction history persistence
+- User authentication with JWT
+
+---
+
+## Author
+
+Prerna Patil
+
+Computer Science Undergraduate | Full-Stack Developer
+
+GitHub: https://github.com/prerna-patil01
